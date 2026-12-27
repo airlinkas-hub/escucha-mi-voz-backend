@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: escucha-mi-voz-nano-banana
+    runtime: docker
+    plan: free
+    envVars:
+      - key: GOOGLE_API_KEY
+        sync: false
+      - key: NANO_BANANA_MODEL
+        value: gemini-2.5-flash-image
+      - key: MAX_DAILY_GENERATIONS
+        value: "50"
